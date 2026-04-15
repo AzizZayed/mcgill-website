@@ -320,6 +320,20 @@ a {
   margin-top: 0.4rem;
 }
 
+/* display:contents makes the <details> element disappear from the layout
+   tree while keeping its DOM semantics. The <summary> and <pre> become
+   direct flex items of .pub-links: the summary sits inline with the other
+   buttons, and the pre (when details is open) takes a full-width row and
+   pushes content below downward. */
+.pub-links .bibtex-block {
+  display: contents;
+}
+
+.pub-links .bibtex-block pre {
+  flex-basis: 100%;
+  margin-top: 0.1rem;
+}
+
 .bibtex-block summary {
   cursor: pointer;
   font-size: 0.82rem;
@@ -355,6 +369,41 @@ a {
   overflow-x: auto;
   white-space: pre;
   line-height: 1.5;
+}
+
+.bibtex-pre-wrap {
+  position: relative;
+}
+
+.bibtex-copy-btn {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.55rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  background: #ffffff;
+  color: #4b5563;
+  border: 1px solid #dde4ed;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  padding: 0;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+  z-index: 1;
+}
+
+.bibtex-copy-btn:hover {
+  background: #eff3f9;
+  color: #2c5aa0;
+  border-color: #2563eb;
+}
+
+.bibtex-copy-btn.copied {
+  color: #16a34a;
+  border-color: #16a34a;
 }
 
 /* ─── Term badge ────────────────────────────────────────────────── */

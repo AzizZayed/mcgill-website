@@ -45,7 +45,7 @@
   </div>
 </header>
 
-<!-- ═══════════════════════════════ PUBLICATIONS ═══════════════════════════════ -->
+<!-- ------------------------------- PUBLICATIONS ------------------------------- -->
 <section id="publications" class="sec">
   <h2><i class="fa-solid fa-newspaper"></i> Publications</h2>
 
@@ -85,10 +85,13 @@
         </a>
         <a href="https://github.com/jonathanvdc/foresight"><i class="fa-brands fa-github"></i> Repo</a>
         <a href="https://jonathanvdc.github.io/files/2026-cc-foresight-slides.pdf"><i class="fa-solid fa-display"></i> Slides</a>
-      </div>
-      <details class="bibtex-block">
-        <summary><i class="fa-solid fa-quote-left"></i> BibTeX</summary>
-        <pre>@inproceedings{vandercruysse2026parallel,
+        <details class="bibtex-block">
+          <summary><i class="fa-solid fa-quote-left"></i> BibTeX</summary>
+          <div class="bibtex-pre-wrap">
+            <button type="button" class="bibtex-copy-btn" aria-label="Copy BibTeX">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          <pre>@inproceedings{vandercruysse2026parallel,
   author    = {Van der Cruysse, Jonathan and Zayed, Abd-El-Aziz and
                Peng, Mai Jacob and Dubach, Christophe},
   title     = {Parallel and Customizable Equality Saturation},
@@ -105,7 +108,9 @@
                Program Optimization, Rewrite Systems},
   location  = {Sydney, NSW, Australia},
 }</pre>
-      </details>
+          </div>
+        </details>
+      </div>
     </div>
   </div>
 
@@ -144,9 +149,12 @@
         <a href="https://github.com/AzizZayed/DialEgg"><i class="fa-brands fa-github"></i> Repo</a>
         <a href="./files/dialegg/zayedcgo24-slides.pdf"><i class="fa-solid fa-display"></i> CGO Slides</a>
         <a href="./files/dialegg/DialEgg_EGRAPHS.pdf"><i class="fa-solid fa-display"></i> EGRAPHS Slides</a>
-      </div>
-      <details class="bibtex-block">
-        <summary><i class="fa-solid fa-quote-left"></i> BibTeX</summary>
+        <details class="bibtex-block">
+          <summary><i class="fa-solid fa-quote-left"></i> BibTeX</summary>
+          <div class="bibtex-pre-wrap">
+            <button type="button" class="bibtex-copy-btn" aria-label="Copy BibTeX">
+              <i class="fa-regular fa-copy"></i>
+            </button>
           <pre>@inproceedings{10.1145/3696443.3708957,
   author    = {Zayed, Abd-El-Aziz and Dubach, Christophe},
   title     = {DialEgg: Dialect-Agnostic MLIR Optimizer using Equality
@@ -165,19 +173,25 @@
   location  = {Las Vegas, NV, USA},
   series    = {CGO '25}
 }</pre>
-      </details>
+          </div>
+        </details>
+      </div>
     </div>
   </div>
 
 </section>
 
-<!-- ═══════════════════════════════ GUEST LECTURES ════════════════════════════ -->
+<!-- ------------------------------- GUEST LECTURES ---------------------------- -->
 <section id="talks" class="sec">
   <h2><i class="fa-solid fa-person-chalkboard"></i> Guest Lectures</h2>
 
   <div class="pub-card">
-    <!-- TODO: replace placeholder with a slides preview image -->
-    <div class="pub-img-placeholder"><i class="fa-regular fa-image"></i></div>
+    <div class="pub-img-wrap">
+      <img src="./files/eqsat.png" class="pub-img" alt="">
+      <img src="./files/eqsat.png" class="pub-img-preview" aria-hidden="true" alt="">
+    </div>
+    <!-- <div class="pub-img-placeholder"><i class="fa-regular fa-image"></i></div> -->
+
     <div class="pub-content">
       <p class="pub-title">
         An Introduction to Equality Saturation and Its Applications
@@ -198,7 +212,7 @@
   </div>
 </section>
 
-<!-- ═══════════════════════════════ TEACHING ══════════════════════════════════ -->
+<!-- ------------------------------- TEACHING ---------------------------------- -->
 <section id="teaching" class="sec">
   <h2><i class="fa-solid fa-chalkboard-user"></i> Teaching</h2>
   <p>Teaching assistant roles at <strong>McGill University</strong>.</p>
@@ -212,5 +226,27 @@
   </dl>
 </section>
 
+<script>
+  document.querySelectorAll('.bibtex-copy-btn').forEach((btn) => {
+    btn.addEventListener('click', async (e) => {
+      e.preventDefault();
+      const pre = btn.parentElement.querySelector('pre');
+      if (!pre) return;
+      try {
+        await navigator.clipboard.writeText(pre.textContent);
+        const icon = btn.querySelector('i');
+        const prevClass = icon.className;
+        icon.className = 'fa-solid fa-check';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          icon.className = prevClass;
+          btn.classList.remove('copied');
+        }, 1500);
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+    });
+  });
+</script>
 </body>
 </html>
