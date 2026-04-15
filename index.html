@@ -3,70 +3,196 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aziz Zayed | Home</title>
+  <title>Aziz Zayed</title>
   <link rel="stylesheet" href="./files/style.css">
-  <link rel="stylesheet" href="./files/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
+
 <nav class="navbar">
-  <a class="nav-main active" href="./">Home</a>
+  <a class="nav-main active" href="#">Home</a>
   <a class="nav-section" href="#publications">Publications</a>
+  <a class="nav-section" href="#talks">Talks</a>
   <a class="nav-section" href="#teaching">Teaching</a>
 </nav>
 
-<h1>Aziz Zayed</h1>
-
-<div class="page-header">
-  <div class="header-left">
-    <p><img src="./files/me.jpg" class="profile-photo">
-    <strong>Aziz Zayed</strong><br>
-    <strong>PhD Student, McGill University</strong></p>
-    <ul>
-      <li>PhD in Compilers, Started Jan. 2026<br>McGill University, CA</li>
-      <li>BEng in Software Engineering, 2024<br>McGill University, CA</li>
-    </ul>
-    <p>I am a PhD student in compilers and compiler optimization.</p>
+<header class="hero">
+  <h1 class="hero-name"><strong>Abd-El-Aziz</strong> Zayed</h1>
+  <div class="hero-body">
+    <img src="./files/me.jpg" class="hero-photo" alt="Aziz Zayed">
+    <div class="hero-content">
+      <p class="hero-affil">
+        PhD Student &middot; McGill University
+      </p>
+      <p>
+        I am a PhD student in compilers and compiler optimization at McGill
+        University, where I started in January&nbsp;2026. I received my BEng in
+        Software Engineering from McGill in&nbsp;2024.
+      </p>
+      <p>
+        My research focuses on equality saturation and its applications to
+        compiler optimization, particularly in the context of MLIR-based compilers.
+      </p>
+      <div class="social-links">
+        <a href="./files/AzizZayedLong.pdf"><i class="fa-solid fa-file-pdf"></i> CV</a>
+        <a href="mailto:aziz.zayed@mail.mcgill.ca"><i class="fa-solid fa-envelope"></i> Email</a>
+        <a href="https://scholar.google.com/citations?hl=en&user=qomkgRUAAAAJ"><i class="fa-solid fa-graduation-cap"></i> Scholar</a>
+        <a href="https://github.com/AzizZayed"><i class="fa-brands fa-github"></i> GitHub</a>
+        <a href="https://www.linkedin.com/in/azizzayed/"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+        <a href="https://orcid.org/0009-0006-5225-5111"><i class="fa-brands fa-orcid"></i> ORCID</a>
+      </div>
+    </div>
   </div>
-  <section id="contact-information" class="header-right">
-    <h2>Contact information</h2>
-    <p>
-      <i class="fa-solid fa-at"></i> aziz.zayed@mail.mcgill.ca<br>
-      <i class="fa-solid fa-phone"></i> 514-806-7980
-    </p>
-  </section>
-</div>
+</header>
 
+<!-- ═══════════════════════════════ PUBLICATIONS ═══════════════════════════════ -->
 <section id="publications" class="sec">
   <h2><i class="fa-solid fa-newspaper"></i> Publications</h2>
-  <h3>Recent publications</h3>
-  <ul>
-    <li>
-      <p><span class="conf-tag">CC'26</span> Jonathan Van der Cruysse,
-      <strong>Abd-El-Aziz Zayed</strong>, Mai Jacob Peng, Christophe Dubach.
-      <a href="https://dl.acm.org/doi/abs/10.1145/3771775.3786266">Parallel and
-      Customizable Equality Saturation</a>. Proceedings of the 35th ACM SIGPLAN
-      International Conference on Compiler Construction, CC, 2026.
-      <span class="tag-aa"></span><span class="tag-ar"></span><span class="tag-rr"></span></p>
-    </li>
-    <li>
-      <p><span class="conf-tag">CGO'25</span> <strong>Abd-El-Aziz Zayed</strong>,
-      Christophe Dubach.
-      <a href="https://dl.acm.org/doi/10.1145/3696443.3708957">DialEgg:
-      Dialect-Agnostic MLIR Optimizer using Equality Saturation with Egglog</a>.
-      Proceedings of the 23rd ACM/IEEE International Symposium on Code Generation
-      and Optimization, CGO, 2025.
-      <span class="tag-aa"></span><span class="tag-ar"></span><span class="tag-rr"></span></p>
-    </li>
-  </ul>
+
+  <div class="pub-card">
+    <!-- TODO: replace placeholder with <img src="./files/papers/cc26-par-eq-sat.png" class="pub-img" alt=""> -->
+    <div class="pub-img-placeholder"><i class="fa-regular fa-image"></i></div>
+    <div class="pub-content">
+      <p class="pub-title">
+        <a href="https://jonathanvdc.github.io/files/2026-cc-foresight.pdf">
+          Parallel and Customizable Equality Saturation
+        </a>
+      </p>
+      <p class="pub-authors">
+        Jonathan Van der Cruysse,
+        <strong>Abd-El-Aziz Zayed</strong>,
+        Mai Jacob Peng,
+        Christophe Dubach
+      </p>
+      <p class="pub-venue">
+        <span class="conf-tag">CC&thinsp;'26</span>
+        35th ACM SIGPLAN International Conference on Compiler Construction, 2026
+      </p>
+      <div class="pub-badges">
+        <img src="https://www.acm.org/binaries/content/gallery/acm/publications/artifact-review-v1_1-badges/artifacts_available_v1_1.png"
+             alt="Artifacts Available">
+        <img src="https://www.acm.org/binaries/content/gallery/acm/publications/artifact-review-v1_1-badges/artifacts_evaluated_reusable_v1_1.png"
+             alt="Artifacts Evaluated — Reusable">
+        <img src="https://www.acm.org/binaries/content/gallery/acm/publications/artifact-review-v1_1-badges/results_reproduced_v1_1.png"
+             alt="Results Reproduced">
+      </div>
+      <div class="pub-links">
+        <a href="https://jonathanvdc.github.io/files/2026-cc-foresight.pdf">
+          <i class="fa-solid fa-file-pdf"></i> Paper
+        </a>
+        <a href="https://github.com/jonathanvdc/foresight"><i class="fa-brands fa-github"></i> Repo</a>
+        <a href="https://jonathanvdc.github.io/files/2026-cc-foresight-slides.pdf"><i class="fa-solid fa-display"></i> Slides</a>
+      </div>
+      <details class="bibtex-block">
+        <summary><i class="fa-solid fa-quote-left"></i> BibTeX</summary>
+          <pre>@inproceedings{vandercruysse2026foresight,
+  author = {Van der Cruysse, Jonathan and Zayed, Abd-El-Aziz and Peng, Mai Jacob and Dubach, Christophe},
+  title = {Parallel and Customizable Equality Saturation},
+  year = {2026},
+  isbn = {9798400722745},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3771775.3786266},
+  doi = {10.1145/3771775.3786266},
+  abstract = {Equality saturation enables compilers to explore many semantically equivalent program variants, deferring optimization decisions to a final extraction phase. However, existing frameworks exhibit sequential execution and hard-coded saturation loops. This limits scalability and requires significant engineering effort to customize saturation behavior. This paper addresses these limitations using three novel techniques. First, it shows how saturation can be parallelized thanks to the use of thread-safe data structures and the notion of deferred e-graph updates. Second, it provides an extensible mechanism to express custom and composable saturation strategies. Third, it generalizes e-graph metadata to support custom e-graph annotations. The implementation, written in Scala, is evaluated on four use-cases: classical program optimization, idiom recognition, scalability strategies and incremental equality saturation. The results show that it outperforms several existing equality saturation engines, including the highly optimized egglog library. When used to reimplement an existing idiom recognition technique, the new design finds higher-quality idioms, 16\texttimes{} faster. Additionally, the design is able to natively express state-of-the-art custom equality saturation behavior such as incremental equality saturation and multi-phase rewriting strategies without any modification to the core library.},
+  booktitle = {Proceedings of the 35th ACM SIGPLAN International Conference on Compiler Construction},
+  pages = {94–105},
+  numpages = {12},
+  keywords = {Compiler Infrastructure, E-Graphs, Equality Saturation, Program Optimization, Rewrite Systems},
+  location = {Sydney, NSW, Australia},
+  series = {CC '26}
+}</pre>
+      </details>
+    </div>
+  </div>
+
+  <div class="pub-card">
+    <!-- TODO: replace placeholder with <img src="./files/papers/cgo25-dialegg.png" class="pub-img" alt=""> -->
+    <div class="pub-img-placeholder"><i class="fa-regular fa-image"></i></div>
+    <div class="pub-content">
+      <p class="pub-title">
+        <a href="./files/zayedcgo25.pdf">
+          DialEgg: Dialect-Agnostic MLIR Optimizer using Equality Saturation with Egglog
+        </a>
+      </p>
+      <p class="pub-authors">
+        <strong>Abd-El-Aziz Zayed</strong>,
+        Christophe Dubach
+      </p>
+      <p class="pub-venue">
+        <span class="conf-tag">CGO&thinsp;'25</span>
+        23rd ACM/IEEE International Symposium on Code Generation and Optimization, 2025
+      </p>
+      <div class="pub-badges">
+        <img src="https://www.acm.org/binaries/content/gallery/acm/publications/artifact-review-v1_1-badges/artifacts_available_v1_1.png"
+             alt="Artifacts Available">
+        <img src="https://www.acm.org/binaries/content/gallery/acm/publications/artifact-review-v1_1-badges/artifacts_evaluated_reusable_v1_1.png"
+             alt="Artifacts Evaluated — Reusable">
+        <img src="https://www.acm.org/binaries/content/gallery/acm/publications/artifact-review-v1_1-badges/results_reproduced_v1_1.png"
+             alt="Results Reproduced">
+      </div>
+      <div class="pub-links">
+        <a href="./files/zayedcgo25.pdf">
+          <i class="fa-solid fa-file-pdf"></i> Paper
+        </a>
+        <a href="https://github.com/AzizZayed/DialEgg"><i class="fa-brands fa-github"></i> Repo</a>
+        <a href="./files/zayedcgo24-slides.pdf"><i class="fa-solid fa-display"></i> CGO Slides</a>
+        <a href="./files/DialEgg_EGRAPHS.pdf"><i class="fa-solid fa-display"></i> EGRAPHS Slides</a>
+      </div>
+      <details class="bibtex-block">
+        <summary><i class="fa-solid fa-quote-left"></i> BibTeX</summary>
+          <pre>@inproceedings{zayed2025dialegg,
+  author    = {Zayed, Abd-El-Aziz and Dubach, Christophe},
+  title     = {{DialEgg}: Dialect-Agnostic {MLIR} Optimizer using
+               Equality Saturation with Egglog},
+  booktitle = {Proceedings of the 23rd ACM/IEEE International
+               Symposium on Code Generation and Optimization},
+  series    = {CGO '25},
+  year      = {2025},
+  doi       = {10.1145/3696443.3708957},
+  publisher = {ACM},
+}</pre>
+      </details>
+    </div>
+  </div>
+
 </section>
 
+<!-- ═══════════════════════════════ GUEST LECTURES ════════════════════════════ -->
+<section id="talks" class="sec">
+  <h2><i class="fa-solid fa-person-chalkboard"></i> Guest Lectures</h2>
+
+  <div class="pub-card">
+    <!-- TODO: replace placeholder with a slides preview image -->
+    <div class="pub-img-placeholder"><i class="fa-regular fa-image"></i></div>
+    <div class="pub-content">
+      <p class="pub-title">
+        An Introduction to Equality Saturation and Its Applications
+      </p>
+      <p class="pub-authors">
+        Aziz Zayed
+      </p>
+      <p class="pub-venue">
+        <a href="https://www.cs.mcgill.ca/~cs520/2026">COMP 520 Compiler Design</a>,
+        McGill University
+        <span class="term-badge">W2025</span>
+        <span class="term-badge">W2026</span>
+      </p>
+      <div class="pub-links">
+        <a href="https://cs.mcgill.ca/~cs520/2026/slides/eqsat.pdf"><i class="fa-solid fa-display"></i> Slides</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ TEACHING ══════════════════════════════════ -->
 <section id="teaching" class="sec">
-  <h2><i class="fa-solid fa-person-chalkboard"></i> Teaching</h2>
-  <p>Teaching roles at <strong>McGill University</strong>.</p>
+  <h2><i class="fa-solid fa-chalkboard-user"></i> Teaching</h2>
+  <p>Teaching assistant roles at <strong>McGill University</strong>.</p>
   <dl class="teaching-list">
     <dt><strong>COMP 520</strong> &ndash; <a href="https://www.cs.mcgill.ca/~cs520/2025">Compiler Design</a></dt>
-    <dd><span class="term-badge">W2025</span> Teaching Assistant &middot; Guest Lecture: <em>"An Introduction to Equality Saturation and Its Applications"</em></dd>
-    <dd><span class="term-badge">W2024</span> Teaching Assistant &middot; Guest Lecture: <em>"An Introduction to Equality Saturation and Its Applications"</em></dd>
+    <dd><span class="term-badge">W2026</span> Teaching Assistant &middot; Guest Lecturer</dd>
+    <dd><span class="term-badge">W2025</span> Teaching Assistant &middot; Guest Lecturer</dd>
 
     <dt><strong>ECSE 250</strong> &ndash; Fundamentals of Software Development</dt>
     <dd><span class="term-badge">F2025</span> Teaching Assistant</dd>
