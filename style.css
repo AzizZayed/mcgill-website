@@ -81,9 +81,9 @@ a {
 
 .hero-body {
   display: grid;
-  grid-template-columns: 200px 1fr;
+  grid-template-columns: auto 1fr;
   gap: 2rem;
-  align-items: start;
+  align-items: center;
 }
 
 .hero-photo {
