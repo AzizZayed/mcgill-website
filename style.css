@@ -183,12 +183,44 @@ a {
   padding-bottom: 0;
 }
 
-/* Real paper image (swap in once you have screenshots) */
+/* Wrapper gives the thumbnail a fixed height and anchors the hover preview */
+.pub-img-wrap {
+  position: relative;
+  width: 150px;
+  height: 108px;
+  flex-shrink: 0;
+}
+
+/* Real paper image — cropped to fixed height */
 .pub-img {
   width: 150px;
+  height: 108px;
+  object-fit: cover;
   border-radius: 6px;
   border: 1px solid #dde4ed;
   display: block;
+}
+
+/* Full-size preview that appears to the right on hover */
+.pub-img-preview {
+  position: absolute;
+  left: calc(100% + 14px);
+  top: 50%;
+  transform: translateY(-50%) scale(0.97);
+  width: 340px;
+  border-radius: 8px;
+  border: 1px solid #dde4ed;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+  background: white;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  z-index: 200;
+}
+
+.pub-img-wrap:hover .pub-img-preview {
+  opacity: 1;
+  transform: translateY(-50%) scale(1);
 }
 
 /* Placeholder shown until a real image is available */
@@ -204,6 +236,7 @@ a {
   color: #90a4ae;
   font-size: 1.6rem;
   flex-shrink: 0;
+  box-sizing: border-box;
 }
 
 .pub-content {
@@ -377,10 +410,19 @@ a {
     grid-template-columns: 1fr;
   }
 
+  .pub-img-wrap {
+    width: 100%;
+    height: 120px;
+  }
+
   .pub-img,
   .pub-img-placeholder {
     width: 100%;
     height: 120px;
+  }
+
+  .pub-img-preview {
+    display: none;
   }
 }
 

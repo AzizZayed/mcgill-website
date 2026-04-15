@@ -50,8 +50,11 @@
   <h2><i class="fa-solid fa-newspaper"></i> Publications</h2>
 
   <div class="pub-card">
-    <!-- TODO: replace placeholder with <img src="./files/papers/cc26-par-eq-sat.png" class="pub-img" alt=""> -->
-    <div class="pub-img-placeholder"><i class="fa-regular fa-image"></i></div>
+    <div class="pub-img-wrap">
+      <img src="./files/foresight/logo.png" class="pub-img" alt="">
+      <img src="./files/foresight/logo.png" class="pub-img-preview" aria-hidden="true" alt="">
+    </div>
+    <!-- <div class="pub-img-placeholder"><i class="fa-regular fa-image"></i></div> -->
     <div class="pub-content">
       <p class="pub-title">
         <a href="https://jonathanvdc.github.io/files/2026-cc-foresight.pdf">
@@ -85,29 +88,32 @@
       </div>
       <details class="bibtex-block">
         <summary><i class="fa-solid fa-quote-left"></i> BibTeX</summary>
-          <pre>@inproceedings{vandercruysse2026foresight,
-  author = {Van der Cruysse, Jonathan and Zayed, Abd-El-Aziz and Peng, Mai Jacob and Dubach, Christophe},
-  title = {Parallel and Customizable Equality Saturation},
-  year = {2026},
-  isbn = {9798400722745},
+        <pre>@inproceedings{vandercruysse2026parallel,
+  author    = {Van der Cruysse, Jonathan and Zayed, Abd-El-Aziz and
+               Peng, Mai Jacob and Dubach, Christophe},
+  title     = {Parallel and Customizable Equality Saturation},
+  booktitle = {Proceedings of the 35th ACM SIGPLAN International Conference
+               on Compiler Construction},
+  series    = {CC '26},
+  year      = {2026},
+  pages     = {94--105},
   publisher = {Association for Computing Machinery},
-  address = {New York, NY, USA},
-  url = {https://doi.org/10.1145/3771775.3786266},
-  doi = {10.1145/3771775.3786266},
-  abstract = {Equality saturation enables compilers to explore many semantically equivalent program variants, deferring optimization decisions to a final extraction phase. However, existing frameworks exhibit sequential execution and hard-coded saturation loops. This limits scalability and requires significant engineering effort to customize saturation behavior. This paper addresses these limitations using three novel techniques. First, it shows how saturation can be parallelized thanks to the use of thread-safe data structures and the notion of deferred e-graph updates. Second, it provides an extensible mechanism to express custom and composable saturation strategies. Third, it generalizes e-graph metadata to support custom e-graph annotations. The implementation, written in Scala, is evaluated on four use-cases: classical program optimization, idiom recognition, scalability strategies and incremental equality saturation. The results show that it outperforms several existing equality saturation engines, including the highly optimized egglog library. When used to reimplement an existing idiom recognition technique, the new design finds higher-quality idioms, 16\texttimes{} faster. Additionally, the design is able to natively express state-of-the-art custom equality saturation behavior such as incremental equality saturation and multi-phase rewriting strategies without any modification to the core library.},
-  booktitle = {Proceedings of the 35th ACM SIGPLAN International Conference on Compiler Construction},
-  pages = {94–105},
-  numpages = {12},
-  keywords = {Compiler Infrastructure, E-Graphs, Equality Saturation, Program Optimization, Rewrite Systems},
-  location = {Sydney, NSW, Australia},
-  series = {CC '26}
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3771775.3786266},
+  url       = {https://doi.org/10.1145/3771775.3786266},
+  keywords  = {Compiler Infrastructure, E-Graphs, Equality Saturation,
+               Program Optimization, Rewrite Systems},
+  location  = {Sydney, NSW, Australia},
 }</pre>
       </details>
     </div>
   </div>
 
   <div class="pub-card">
-    <img src="./files/dialegg/ov.svg" class="pub-img" alt="">
+    <div class="pub-img-wrap">
+      <img src="./files/dialegg/ov.svg" class="pub-img" alt="">
+      <img src="./files/dialegg/ov.svg" class="pub-img-preview" aria-hidden="true" alt="">
+    </div>
     <!-- <div class="pub-img-placeholder"><i class="fa-regular fa-image"></i></div> -->
     <div class="pub-content">
       <p class="pub-title">
@@ -141,16 +147,23 @@
       </div>
       <details class="bibtex-block">
         <summary><i class="fa-solid fa-quote-left"></i> BibTeX</summary>
-          <pre>@inproceedings{zayed2025dialegg,
+          <pre>@inproceedings{10.1145/3696443.3708957,
   author    = {Zayed, Abd-El-Aziz and Dubach, Christophe},
-  title     = {{DialEgg}: Dialect-Agnostic {MLIR} Optimizer using
-               Equality Saturation with Egglog},
-  booktitle = {Proceedings of the 23rd ACM/IEEE International
-               Symposium on Code Generation and Optimization},
-  series    = {CGO '25},
+  title     = {DialEgg: Dialect-Agnostic MLIR Optimizer using Equality
+               Saturation with Egglog},
   year      = {2025},
+  isbn      = {9798400712753},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  url       = {https://doi.org/10.1145/3696443.3708957},
   doi       = {10.1145/3696443.3708957},
-  publisher = {ACM},
+  booktitle = {Proceedings of the 23rd ACM/IEEE International Symposium
+               on Code Generation and Optimization},
+  pages     = {271–283},
+  numpages  = {13},
+  keywords  = {Egg, Egglog, Equality Saturation, MLIR},
+  location  = {Las Vegas, NV, USA},
+  series    = {CGO '25}
 }</pre>
       </details>
     </div>
