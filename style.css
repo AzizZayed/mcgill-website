@@ -78,9 +78,8 @@ a {
 
 .hero-heading {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  column-gap: 0.5rem;
+  flex-direction: column;
+  gap: 0.15rem;
   margin: 0 0 0.9rem;
 }
 
@@ -496,11 +495,6 @@ a {
     width: 150px;
     margin: 0 auto;
   }
-
-  .hero-sep {
-    display: none;
-  }
-
   .pub-card {
     grid-template-columns: 1fr;
   }
