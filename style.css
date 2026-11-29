@@ -289,7 +289,12 @@ a {
 }
 
 .pub-authors .coauthor a {
+  color: inherit;
   text-decoration: none;
+}
+
+.pub-authors .coauthor a:hover {
+  text-decoration: underline;
 }
 
 .pub-venue {
