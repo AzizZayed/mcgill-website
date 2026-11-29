@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 432" width="600" height="432" role="img" aria-label="MatchaHLS logo">
+  <title>MatchaHLS</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="80%">
+      <stop offset="0" stop-color="#fbfdf7"/>
+      <stop offset="1" stop-color="#e3eed6"/>
+    </radialGradient>
+    <linearGradient id="bowl" gradientUnits="userSpaceOnUse" x1="180" y1="250" x2="420" y2="390">
+      <stop offset="0" stop-color="#4f9a4a"/>
+      <stop offset="1" stop-color="#1f4f2b"/>
+    </linearGradient>
+    <linearGradient id="tea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c4e39a"/>
+      <stop offset="1" stop-color="#8cc265"/>
+    </linearGradient>
+    <linearGradient id="trace" gradientUnits="userSpaceOnUse" x1="300" y1="250" x2="300" y2="90">
+      <stop offset="0" stop-color="#7ab857"/>
+      <stop offset="1" stop-color="#2f6b36"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="432" fill="url(#bg)"/>
+
+  <g transform="translate(300 216) scale(1.14) translate(-300 -231)">
+    <!-- soft shadow under the bowl -->
+    <ellipse cx="300" cy="390" rx="122" ry="9" fill="#2f6b36" opacity="0.13"/>
+
+    <!-- bowl -->
+    <rect x="258" y="362" width="84" height="20" rx="7" fill="#1f4f2b"/>
+    <path d="M166 256 H434 C434 318 398 370 326 370 H274 C202 370 166 318 166 256 Z" fill="url(#bowl)"/>
+    <path d="M190 284 C196 316 214 340 244 352" fill="none" stroke="#b5dc8c" stroke-width="7" stroke-linecap="round" opacity="0.45"/>
+    <ellipse cx="300" cy="256" rx="134" ry="19" fill="#1f4f2b"/>
+    <ellipse cx="300" cy="257" rx="121" ry="13" fill="url(#tea)"/>
+
+    <!-- ripples where the steam leaves the tea -->
+    <g fill="#7ab857">
+      <ellipse cx="236" cy="257" rx="14" ry="4"/>
+      <ellipse cx="300" cy="258" rx="14" ry="4"/>
+      <ellipse cx="364" cy="257" rx="14" ry="4"/>
+    </g>
+
+    <!-- steam as circuit traces: one arm per variant -->
+    <g fill="none" stroke="url(#trace)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M236 256 V222 L258 200 V176 L236 154 V138"/>
+      <path d="M300 256 V206 L322 184 V152 L300 130 V106"/>
+      <path d="M364 256 V222 L386 200 V176 L364 154 V138"/>
+    </g>
+
+    <!-- the variants of the sum type: square, circle, diamond -->
+    <g fill="#2f6b36">
+      <rect x="216" y="100" width="40" height="40" rx="7"/>
+      <circle cx="300" cy="86" r="23"/>
+      <rect x="344" y="100" width="40" height="40" rx="7" transform="rotate(45 364 120)"/>
+    </g>
+  </g>
+</svg>
