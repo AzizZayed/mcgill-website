@@ -76,11 +76,19 @@ a {
   padding: 2rem 0 1.5rem;
 }
 
+.hero-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.5rem;
+  margin: 0 0 0.9rem;
+}
+
 .hero-name {
-  text-align: center;
   font-size: 2.2rem;
   font-weight: 400;
-  margin: 0 0 1.6rem;
+  line-height: 1.2;
+  margin: 0;
   letter-spacing: -0.01em;
 }
 
@@ -108,7 +116,6 @@ a {
 .hero-affil {
   font-size: 1.05rem;
   color: #555;
-  margin: 0 0 0.9rem;
 }
 
 .hero-content p {
@@ -488,6 +495,10 @@ a {
   .hero-photo {
     width: 150px;
     margin: 0 auto;
+  }
+
+  .hero-sep {
+    display: none;
   }
 
   .pub-card {
